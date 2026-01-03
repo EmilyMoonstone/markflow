@@ -1,6 +1,6 @@
 name: markflow
-description: "A new Flutter package project."
-version: 0.0.1
+description: "A block-based Markdown editor for Flutter with paragraph-level live preview."
+version: 0.1.0
 repository: https://github.com/EmilyMoonstone/markflow
 issue_tracker: https://github.com/EmilyMoonstone/markflow/issues
 
@@ -11,6 +11,7 @@ environment:
 dependencies:
   flutter:
     sdk: flutter
+  markdown: ^7.3.0
 
 dev_dependencies:
   flutter_test:
